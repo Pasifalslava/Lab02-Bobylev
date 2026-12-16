@@ -108,3 +108,16 @@ Console.WriteLine($"Год рождения: {studentBirthYear} (в 2030 буд�
 Console.WriteLine($"Средний балл: {studentGpa}");
 Console.WriteLine($"Балл >= 4.0: {isGoodGpa}");
 Console.WriteLine($"Любимая буква: {favLetter}");
+
+// Самостоятельные задания 
+Console.WriteLine();
+Console.WriteLine("Калькулятор ИМТ");
+
+Console.Write("Введите рост в метрах (например 1,75): ");
+double height = double.Parse(Console.ReadLine());
+
+Console.Write("Введите вес в килограммах (например 68,5): ");
+double weight = double.Parse(Console.ReadLine());
+
+double bmi = weight / (height * height);
+Console.WriteLine($"ИМТ: {bmi:F2}");
