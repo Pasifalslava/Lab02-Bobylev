@@ -133,3 +133,18 @@ string firstName = Console.ReadLine();
 
 char firstInitial = firstName[0];
 Console.WriteLine($"{surname} {firstInitial}.");
+
+Console.WriteLine();
+Console.WriteLine("TryParse на трёх типах");
+
+Console.Write("Введите целое число: ");
+bool intOk = int.TryParse(Console.ReadLine(), out int parsedInt);
+Console.WriteLine($"Целое число — успех: {intOk}, значение: {parsedInt}");
+
+Console.Write("Введите дробное число: ");
+bool doubleOk = double.TryParse(Console.ReadLine(), out double parsedDouble);
+Console.WriteLine($"Дробное число — успех: {doubleOk}, значение: {parsedDouble}");
+
+Console.Write("Введите дату (дд.мм.гггг): ");
+bool dateOk = DateTime.TryParse(Console.ReadLine(), out DateTime parsedDate);
+Console.WriteLine($"Дата — успех: {dateOk}, значение: {parsedDate:dd.MM.yyyy}");
